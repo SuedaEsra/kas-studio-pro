@@ -1,8 +1,6 @@
-// Kaş Studio Pro — Lightweight Offline-Ready PWA Service Worker
-const CACHE_NAME = 'kas-studio-pro-v1';
-const CORE_ASSETS = [
-  './',
-  './index.html',
+// Kaş Studio Pro — Fresh-First Offline-Ready PWA Service Worker (v4)
+const CACHE_NAME = 'kas-studio-pro-v4';
+const STATIC_ASSETS = [
   './manifest.json',
   './privacy.html',
   './icons/icon.svg',
@@ -17,7 +15,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(CORE_ASSETS))
+      .then((cache) => cache.addAll(STATIC_ASSETS))
       .then(() => self.skipWaiting())
       .catch(() => self.skipWaiting())
   );
@@ -39,11 +37,10 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  // Only cache same-origin assets; never intercept external CDNs (MediaPipe / Google Fonts)
   if (url.origin !== self.location.origin) return;
 
-  // Heavy static studio images & icons: cache-first
-  if (url.pathname.includes('/assets/') || url.pathname.includes('/icons/')) {
+  // Heavy static studio photos & icons: cache-first
+  if (url.pathname.includes('/icons/') || url.pathname.endsWith('.jpg')) {
     event.respondWith(
       caches.match(req).then(
         (cached) =>
@@ -60,9 +57,9 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // App shell & JS/CSS bundles: network-first with offline cache fallback
+  // HTML navigations & hashed JS/CSS: ALWAYS check network fresh (bypass stale HTTP cache!)
   event.respondWith(
-    fetch(req)
+    fetch(new Request(req, { cache: 'no-cache' }))
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
@@ -70,6 +67,6 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+      .catch(() => caches.match(req))
   );
 });
