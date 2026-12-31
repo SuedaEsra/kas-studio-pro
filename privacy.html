@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gizlilik Politikası — Kaş Studio Pro</title>
+    <title>Gizlilik Politikası / Privacy Policy — Kaş Studio Pro</title>
     <meta name="theme-color" content="#13100e" />
     <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
     <style>
@@ -15,14 +15,14 @@
         min-height: 100vh;
         background: radial-gradient(circle at 50% 0%, #241b16 0%, #120e0c 60%, #0b0807 100%);
         color: #f4ece3;
-        font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
         line-height: 1.65;
         padding: 36px 20px 64px;
       }
       .card {
-        max-width: 720px;
+        max-width: 760px;
         margin: 0 auto;
-        background: rgba(28, 22, 19, 0.86);
+        background: rgba(28, 22, 19, 0.88);
         border: 1px solid rgba(232, 200, 152, 0.22);
         border-radius: 24px;
         padding: 32px 28px;
@@ -37,27 +37,31 @@
       }
       h1 {
         font-family: Georgia, serif;
-        font-size: 32px;
+        font-size: 30px;
         margin: 8px 0 6px;
         color: #fbf6f0;
       }
       h2 {
-        font-size: 17px;
-        margin: 26px 0 8px;
+        font-size: 16.5px;
+        margin: 24px 0 8px;
         color: #ecd1a6;
       }
-      p, li {
-        color: rgba(244, 236, 227, 0.84);
-        font-size: 15px;
+      p,
+      li {
+        color: rgba(244, 236, 227, 0.86);
+        font-size: 14.5px;
       }
       ul {
         padding-left: 20px;
+      }
+      a {
+        color: #ecd1a6;
       }
       .pill {
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        margin-top: 22px;
+        margin-top: 24px;
         padding: 11px 20px;
         border-radius: 999px;
         background: #e4c390;
@@ -68,8 +72,8 @@
       }
       hr {
         border: 0;
-        border-top: 1px solid rgba(232, 200, 152, 0.16);
-        margin: 28px 0;
+        border-top: 1px solid rgba(232, 200, 152, 0.18);
+        margin: 32px 0;
       }
     </style>
   </head>
@@ -77,44 +81,202 @@
     <main class="card">
       <div class="eyebrow">KAŞ STUDIO PRO</div>
       <h1>Gizlilik Politikası</h1>
-      <p><strong>Son güncelleme:</strong> 2026</p>
-
-      <h2>1. Fotoğraflarınız Cihazınızdan Asla Çıkmaz</h2>
+      <p><strong>Son güncelleme:</strong> 31 Aralık 2026</p>
       <p>
-        <strong>Kendi Yüzünle Dene</strong> modunda çektiğiniz selfie’ler ve galeriden seçtiğiniz
-        fotoğraflar tamamen kendi tarayıcınızda / cihaz belleğinizde işlenir.
+        Bu Gizlilik Politikası, <strong>Kaş Studio Pro</strong> iOS uygulaması ve web sürümünün
+        verileri nasıl işlediğini şeffaf biçimde açıklar.
+      </p>
+
+      <h2>1. Selfie, Kamera ve Fotoğraf İşleme (Tamamen Cihaz İçi)</h2>
+      <p>
+        <strong>Kendi Yüzünle Dene</strong> modunda çektiğiniz selfie’ler ve fotoğraf arşivinizden
+        seçtiğiniz görseller <strong>yalnızca cihazınızın geçici belleğinde (RAM)</strong> işlenir.
       </p>
       <ul>
-        <li>Hiçbir fotoğraf harici bir sunucuya veya yapay zekâ API’sine gönderilmez.</li>
-        <li>Fotoğraflarınız kalıcı olarak kaydedilmez, veritabanında tutulmaz veya üçüncü taraflarla paylaşılmaz.</li>
-        <li>Moddan çıktığınızda geçici görsel verileri anında bellekten temizlenir.</li>
+        <li>
+          Yüz hizalama için kullanılan açık kaynaklı MediaPipe yüz işaretleyici (Face Landmarker)
+          modeli uygulamanın içine yerel olarak gömülüdür; hiçbir fotoğraf harici sunucuya veya
+          yapay zekâ API’sine gönderilmez.
+        </li>
+        <li>
+          Yüz verisi, biyometrik şablon veya fotoğraf saklanmaz, paylaşılmaz ve moddan çıktığınızda
+          anında bellekten temizlenir.
+        </li>
+        <li>
+          Kamera ve fotoğraf arşivi izinleri yalnızca ilgili özelliği kullandığınızda istenir;
+          Öncesi/Sonrası görseli veya 5 saniyelik video yalnızca siz <em>İndir / Paylaş</em>
+          dediğinizde cihazınıza kaydedilir.
+        </li>
       </ul>
 
-      <h2>2. Kamera &amp; Galeri İzinleri</h2>
+      <h2>2. Reklamlar, Apple ATT ve Avrupa (GDPR / UMP) Onayı</h2>
       <p>
-        Kamera erişimi yalnızca siz <em>"Selfie Çek"</em> butonuna bastığınızda istenir. İstediğiniz an
-        tarayıcı ayarlarınızdan izni kaldırabilir veya yalnızca galeriden fotoğraf yükleyebilirsiniz.
+        iOS uygulamasında ücretsiz sürümü desteklemek amacıyla <strong>Google AdMob</strong>
+        aracılığıyla geçiş reklamları (müşteri geçişlerinde, sıklık sınırlı) ve isteğe bağlı ödüllü
+        video reklamlar (özel ağda seçenekleri) gösterilebilir.
+      </p>
+      <ul>
+        <li>
+          Google AdMob; reklam sunumu, sahtecilik önleme ve performans ölçümü için cihaz
+          tanımlayıcıları (iOS’te yalnızca izin verirseniz IDFA), yaklaşık konum (IP tabanlı),
+          reklam etkileşimleri ve tanılama verilerini işleyebilir.
+        </li>
+        <li>
+          <strong>Apple App Tracking Transparency (ATT):</strong> iOS 14 ve üzeri cihazlarda
+          kişiselleştirilmiş reklam izni açıkça sorulur; reddettiğinizde yalnızca kişiselleştirilmemiş
+          reklamlar gösterilir.
+        </li>
+        <li>
+          <strong>GDPR / Google UMP:</strong> Avrupa Ekonomik Alanı (EEA), Birleşik Krallık ve
+          İsviçre’deki kullanıcılara reklam isteğinden önce Google UMP onay formu sunulur. Onay
+          tercihinizi uygulama içindeki <em>Gizlilik Ayarları</em> bağlantısından dilediğiniz zaman
+          güncelleyebilirsiniz.
+        </li>
+        <li>
+          Google’ın veri işleme politikası:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener"
+            >policies.google.com/privacy</a
+          >
+        </li>
+      </ul>
+
+      <h2>3. Uygulama İçi Satın Almalar (Apple App Store &amp; RevenueCat)</h2>
+      <p>
+        iOS uygulamasında isteğe bağlı tek seferlik <strong>Reklamları Kaldır (remove_ads)</strong>
+        satın alımı sunulur. Ödemeler tamamen <strong>Apple App Store</strong> tarafından işlenir;
+        kart veya fatura bilgilerinize hiçbir zaman erişmeyiz.
+      </p>
+      <ul>
+        <li>
+          Satın alma hakkınızı doğrulamak ve <em>Satın Alımları Geri Yükle</em> işlevini sağlamak
+          için <strong>RevenueCat</strong> kullanılır. RevenueCat yalnızca anonim uygulama kullanıcı
+          kimliği ve Apple satın alma makbuz/hak bilgisini işler.
+        </li>
+        <li>
+          RevenueCat gizlilik politikası:
+          <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+            >revenuecat.com/privacy</a
+          >
+        </li>
+      </ul>
+
+      <h2>4. Cihaz İçi Yerel Depolama</h2>
+      <p>
+        Salon seviyesi, puan/jeton ilerlemesi, dil tercihi ve çevrimdışı <em>Reklamları Kaldır</em>
+        durumu yalnızca cihazınızda yerel olarak (<code>localStorage</code> / <code>UserDefaults</code>)
+        saklanır.
       </p>
 
-      <h2>3. Yüz Hizalama Modeli &amp; Paylaşım</h2>
+      <h2>5. Çocukların Gizliliği</h2>
       <p>
-        Otomatik yüz hizalama için açık kaynaklı MediaPipe yüz işaretleyici model dosyaları yalnızca
-        cihazınıza indirilir ve hesaplama tamamen yerel olarak yapılır. Öncesi/Sonrası görseli veya
-        5 saniyelik timelapse videosu yalnızca siz <em>İndir</em> veya <em>Paylaş</em> butonuna
-        bastığınızda cihazınıza aktarılır.
+        Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri
+        toplanmaz.
+      </p>
+
+      <h2>6. Haklarınız ve İletişim</h2>
+      <p>
+        Gizlilik haklarınız, veri talepleriniz veya sorularınız için bize şu e-posta adresinden
+        ulaşabilirsiniz: <strong>[EMAIL]</strong>
       </p>
 
       <hr />
 
       <div class="eyebrow">PRIVACY POLICY (ENGLISH)</div>
+      <h1>Privacy Policy</h1>
+      <p><strong>Last updated:</strong> December 31, 2026</p>
       <p>
-        <strong>Kaş Studio Pro</strong> processes all selfies and uploaded photos strictly
-        <strong>locally on your device</strong>. No user photos are uploaded to servers, sent to
-        external AI APIs, or stored persistently. Temporary in-memory photo data is cleared when you
-        exit the selfie mode. Exports and shares only happen when explicitly triggered by you.
+        This Privacy Policy explains how the <strong>Kaş Studio Pro</strong> iOS app and web
+        edition handle information.
       </p>
 
-      <a class="pill" href="./">← Stüdyoya Dön</a>
+      <h2>1. Selfies, Camera &amp; Photo Processing (100% On-Device)</h2>
+      <p>
+        Selfies captured and photos selected in <strong>My Face Studio (Try On Your Face)</strong>
+        are processed <strong>strictly locally in temporary device memory (RAM)</strong>.
+      </p>
+      <ul>
+        <li>
+          The open-source MediaPipe Face Landmarker model is bundled locally inside the app; no
+          photos or facial images are ever uploaded to our servers or third-party AI APIs.
+        </li>
+        <li>
+          We do not collect, store, or share facial geometry, biometric identifiers, or user photos.
+          Temporary image data is cleared from memory when you exit the selfie studio.
+        </li>
+        <li>
+          Camera and Photo Library permissions are requested only when you use those features.
+          Before/After cards and 5-second videos are saved only when you explicitly tap Save or
+          Share.
+        </li>
+      </ul>
+
+      <h2>2. Advertising, Apple ATT &amp; GDPR Consent (Google UMP)</h2>
+      <p>
+        To support the free iOS version, the app uses <strong>Google AdMob</strong> to serve
+        frequency-capped interstitial ads between clients and optional rewarded video ads (to unlock
+        specialty waxes).
+      </p>
+      <ul>
+        <li>
+          Google AdMob may collect device identifiers (including IDFA on iOS only if you grant ATT
+          permission), coarse IP-based location, ad interactions, and diagnostics for ad delivery,
+          fraud prevention, and measurement.
+        </li>
+        <li>
+          <strong>Apple App Tracking Transparency (ATT):</strong> On iOS 14+, you are asked before
+          any cross-app tracking identifier is accessed. Declining ATT still allows full app use
+          with non-personalized ads.
+        </li>
+        <li>
+          <strong>GDPR / Google UMP:</strong> Users in the EEA, UK, and Switzerland are shown the
+          Google User Messaging Platform (UMP) consent form before ad requests are made, and can
+          update choices anytime via the in-app <em>Privacy Settings</em> option.
+        </li>
+        <li>
+          Google Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener"
+            >policies.google.com/privacy</a
+          >
+        </li>
+      </ul>
+
+      <h2>3. In-App Purchases (Apple App Store &amp; RevenueCat)</h2>
+      <p>
+        The iOS app offers an optional one-time non-consumable purchase
+        (<strong>Remove Ads / remove_ads</strong>). All payments are processed directly by the
+        <strong>Apple App Store</strong>; we never receive or store payment card information.
+      </p>
+      <ul>
+        <li>
+          We use <strong>RevenueCat</strong> to verify Apple purchase receipts, manage entitlements,
+          and power <em>Restore Purchases</em> using an anonymous app user ID and purchase history.
+        </li>
+        <li>
+          RevenueCat Privacy Policy:
+          <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener"
+            >revenuecat.com/privacy</a
+          >
+        </li>
+      </ul>
+
+      <h2>4. On-Device Storage</h2>
+      <p>
+        Salon progress, language preference, and offline purchase entitlement cache are stored
+        locally on your device (<code>localStorage</code> / <code>UserDefaults</code>).
+      </p>
+
+      <h2>5. Children’s Privacy</h2>
+      <p>
+        Kaş Studio Pro is not directed to children under 13, and we do not knowingly collect
+        personal data from children.
+      </p>
+
+      <h2>6. Your Rights &amp; Contact</h2>
+      <p>
+        For privacy inquiries or data requests, contact us at: <strong>[EMAIL]</strong>
+      </p>
+
+      <a class="pill" href="./">← Stüdyoya Dön / Back to Studio</a>
     </main>
   </body>
 </html>
