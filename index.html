@@ -37,8 +37,8 @@
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.json" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
-    <script type="module" crossorigin src="./assets/index-jQsaTfHZ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CuaRexrZ.css">
+    <script type="module" crossorigin src="./assets/index-J9iCcKl2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DPd_nR09.css">
   </head>
   <body>
     <div id="app">
@@ -61,8 +61,9 @@
             <div class="career-top">
               <span id="career-client" class="career-client">Müşteri #1 · Selin</span>
               <span class="career-stats">
+                <span id="career-goals-compact" class="career-goals-compact">0/2</span>
                 <span id="career-level" class="career-lvl">Lv.1</span>
-                <span id="career-coins" class="career-coins">✦ 0</span>
+                <button id="career-coins" class="career-coins career-coins-btn" type="button" title="Stüdyo Butiğini Aç">✦ 0</button>
               </span>
             </div>
             <div id="career-request" class="career-req">Doğal kavis ver, taşan kılları temizle</div>
@@ -95,6 +96,12 @@
           </button>
           <button id="btn-blemish" class="pill-btn" title="Cilt Bakımı">
             <span id="blemish-label">Cilt</span>
+          </button>
+          <button id="btn-boutique" class="pill-btn" title="Stüdyo Butiği (Alet Kaplamaları & Ağdalar)">
+            <span id="boutique-label">Butik</span>
+          </button>
+          <button id="btn-lookbook" class="pill-btn" title="Portföy / Lookbook">
+            <span id="lookbook-label">Portföy</span>
           </button>
           <button id="btn-pro-menu" class="pill-btn" title="Reklamları Kaldır / Satın Alımları Geri Yükle">
             <span id="pro-menu-label">Reklamsız</span>
@@ -264,6 +271,7 @@
             <div id="finish-stars" class="finish-stars">★★★★★</div>
             <h2 id="finish-title">Kusursuz Dokunuş</h2>
             <p id="finish-subtitle" class="finish-subtitle"></p>
+            <p id="finish-client-quote" class="finish-client-quote"></p>
           </div>
 
           <div class="studio-tabs">
@@ -387,6 +395,65 @@
             <button id="btn-pro-privacy-options" class="privacy-foot-btn hidden" type="button">
               Gizlilik Ayarları
             </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Studio Boutique Modal (Cosmetic Coin Shop) -->
+      <div id="boutique-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="boutique-title">
+        <div class="pro-card boutique-card">
+          <button id="btn-close-boutique" class="modal-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <div class="pro-eyebrow">KAŞ STUDIO PRO</div>
+          <h2 id="boutique-title" class="pro-title">Stüdyo Butiği</h2>
+          <div id="boutique-balance" class="boutique-balance">✦ 0 Jeton</div>
+          <div class="boutique-section-title" id="boutique-finishes-heading">Alet Kaplamaları</div>
+          <div id="boutique-finishes-list" class="boutique-list"></div>
+          <div class="boutique-section-title" id="boutique-waxes-heading">Kalıcı Lüks Ağdalar</div>
+          <div id="boutique-waxes-list" class="boutique-list"></div>
+        </div>
+      </div>
+
+      <!-- Studio Lookbook / Portfolio Modal -->
+      <div id="lookbook-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lookbook-title">
+        <div class="pro-card lookbook-card">
+          <button id="btn-close-lookbook" class="modal-close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+          <div class="pro-eyebrow">KAŞ STUDIO PRO</div>
+          <h2 id="lookbook-title" class="pro-title">Portföy · Lookbook</h2>
+          <p id="lookbook-sub" class="pro-sub">
+            Tamamladığın son 6 stüdyo dönüşümü cihazında saklanır.
+          </p>
+          <div id="lookbook-empty" class="lookbook-empty hidden">
+            Henüz kayıtlı bir dönüşüm yok. İlk müşterini tamamladığında burada görünecek.
+          </div>
+          <div id="lookbook-grid" class="lookbook-grid"></div>
+          <div id="lookbook-detail" class="lookbook-detail hidden">
+            <div class="lookbook-detail-head">
+              <strong id="lookbook-detail-name">Selin</strong>
+              <span id="lookbook-detail-meta">★★★★★ · 94/100</span>
+            </div>
+            <div class="ba-viewer" id="lb-ba-viewer">
+              <img id="lb-after-img" class="ba-img" alt="Sonrası" />
+              <div id="lb-before-clip" class="ba-before-clip">
+                <img id="lb-before-img" class="ba-img" alt="Öncesi" />
+              </div>
+              <div id="lb-divider" class="ba-divider">
+                <div class="ba-handle">⇄</div>
+              </div>
+              <span class="ba-tag ba-tag-before" data-i18n="before">ÖNCESİ</span>
+              <span class="ba-tag ba-tag-after" data-i18n="after">SONRASI</span>
+            </div>
+            <div class="lookbook-detail-actions">
+              <button id="btn-lb-share" class="primary-btn" type="button">Paylaş / İndir</button>
+              <button id="btn-lb-back" class="secondary-btn" type="button">Geri</button>
+            </div>
           </div>
         </div>
       </div>
