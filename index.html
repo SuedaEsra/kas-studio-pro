@@ -37,11 +37,90 @@
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.json" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
-    <script type="module" crossorigin src="./assets/index-oyu_dvHu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D-fWDone.css">
+    <script type="module" crossorigin src="./assets/index-Dh0DDgXy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-OgfyR52W.css">
   </head>
   <body>
     <div id="app">
+      <!-- Luxury Editorial Home / Splash Screen -->
+      <section id="home-screen" class="home-screen" aria-label="Başlangıç Ekranı">
+        <div class="home-bg-glow"></div>
+        <div class="home-top-bar">
+          <button id="home-btn-lang" class="home-top-pill" type="button">TR</button>
+          <div class="home-top-right">
+            <button id="home-coins-btn" class="home-top-pill home-coins-pill" type="button" title="Stüdyo Butiği">
+              ✦ <span id="home-coins-val">0</span>
+            </button>
+            <button id="home-btn-sound" class="home-icon-pill active" type="button" aria-label="Ses">
+              <svg id="home-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 6 6.5 9.5H3v5h3.5L11 18V6z" />
+                <path d="M15.2 9a4.2 4.2 0 0 1 0 6" />
+                <path d="M18.2 6.2a8.2 8.2 0 0 1 0 11.6" />
+              </svg>
+              <svg id="home-sound-off" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 6 6.5 9.5H3v5h3.5L11 18V6z" />
+                <path d="m21 9.5-5 5M16 9.5l5 5" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="home-hero">
+          <div class="home-emblem" aria-hidden="true">
+            <svg viewBox="0 0 120 64" fill="none">
+              <path d="M14 40C34 16 68 12 106 32" stroke="url(#goldArch)" stroke-width="4.2" stroke-linecap="round" />
+              <path d="M22 44C40 24 69 20 100 35" stroke="url(#goldArch)" stroke-width="1.4" stroke-linecap="round" opacity="0.55" />
+              <path d="M36 46l-3 9M48 44l-2 10M60 43v11M72 44l2 10M84 46l3 9" stroke="url(#goldArch)" stroke-width="1.5" stroke-linecap="round" opacity="0.72" />
+              <circle cx="96" cy="14" r="2.2" fill="#f3d89f" />
+              <defs>
+                <linearGradient id="goldArch" x1="14" y1="20" x2="106" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#f6e0b3" />
+                  <stop offset="0.55" stop-color="#d4b074" />
+                  <stop offset="1" stop-color="#9c7642" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="home-kicker" id="home-kicker">ATELIER · ASMR BEAUTY</div>
+          <h1 class="home-title">Kaş Studio Pro</h1>
+          <p class="home-subtitle" id="home-subtitle">
+            Kaş tasarımı, sıcak ağda, kirpik lifting ve cilt bakımı stüdyon seni bekliyor.
+          </p>
+
+          <div class="home-actions">
+            <button id="home-btn-start" class="home-primary-btn" type="button">
+              <span id="home-start-label">Başla · Müşteri Al</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <div class="home-secondary-grid">
+              <button id="home-btn-selfie" class="home-secondary-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                  <circle cx="12" cy="13" r="3.2" />
+                </svg>
+                <span id="home-selfie-label">Kendi Yüzünle Dene</span>
+              </button>
+
+              <button id="home-btn-boutique" class="home-secondary-btn" type="button">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2.5 14.6 9.4 21.5 12l-6.9 2.6L12 21.5l-2.6-6.9L2.5 12l6.9-2.6Z" />
+                </svg>
+                <span id="home-boutique-label">Stüdyo Butiği</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="home-footer">
+          <button id="home-btn-pro" class="home-foot-link" type="button">Reklamları Kaldır · Geri Yükle</button>
+          <span class="home-foot-dot">·</span>
+          <a class="home-foot-link" href="./privacy.html" target="_blank" rel="noopener">Gizlilik</a>
+        </footer>
+      </section>
+
       <!-- Interactive 60 FPS Photorealistic Beauty Canvas -->
       <canvas id="game-canvas"></canvas>
 
@@ -49,6 +128,12 @@
       <header class="top-hud">
         <div class="hud-left">
           <div class="top-brand-row">
+            <button id="btn-home" class="home-back-btn" type="button" title="Başlangıç Ekranı" aria-label="Ana Ekran">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5 12 3l9 7.5" />
+                <path d="M5.5 9.5V20h13V9.5" />
+              </svg>
+            </button>
             <div class="brand-pill">
               <span class="brand-title">KAŞ STUDIO PRO</span>
             </div>
@@ -155,6 +240,9 @@
             <button id="btn-pencil-eraser" class="stencil-pill" type="button">Silgi</button>
             <button id="btn-pencil-clear" class="stencil-pill" type="button">Temizle</button>
           </div>
+        </div>
+        <div id="glam-wrap" class="ctx-group hidden">
+          <div id="glam-pills" class="stencil-pills"></div>
         </div>
         <div id="stencil-wrap" class="ctx-group hidden">
           <div id="stencil-pills" class="stencil-pills"></div>
