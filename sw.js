@@ -1,5 +1,5 @@
 // Kaş Studio Pro — Fresh-First Offline-Ready PWA Service Worker (v4)
-const CACHE_NAME = 'kas-studio-pro-v14';
+const CACHE_NAME = 'kas-studio-pro-v15';
 const STATIC_ASSETS = [
   './manifest.json',
   './privacy.html',
